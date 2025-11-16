@@ -4,7 +4,7 @@ const { chromium } = require('playwright');  // Importing Playwright
   // Launch browser with slower actions
   const browser = await chromium.launch({
     headless: false,  
-    slowMo: 1500      
+    slowMo: 3500 // Slow down actions by 3500ms
   });
 
   const page = await browser.newPage();
